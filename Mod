@@ -1,0 +1,5 @@
+ffmenu/
+├─ cpp/main.cpp
+├─ cpp/CMakeLists.txt
+├─ java/com/ff/menu/Menu.java
+└─ .github/workflows/build.yml
